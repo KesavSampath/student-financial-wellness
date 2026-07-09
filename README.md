@@ -1,17 +1,33 @@
-# student_financial_wellness
+# Budgetly – Student Financial Wellness App
 
-A new Flutter project.
+A Flutter application that helps students manage their expenses, budget, and financial wellness.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Dashboard
+- Expense Management (CRUD)
+- Budget Tracking
+- Analytics Charts
+- PDF Export
+- Local Storage using SharedPreferences
+- Swipe to Delete
+- Edit Expense
+- Profile Summary
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Provider
+- SharedPreferences
+- fl_chart
+- pdf
+- printing
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+
+(Add screenshots here)
+
+## Author
+
+Kesav S G
